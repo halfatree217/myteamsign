@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "notes": "Victory bells removed; clearer update screen",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-3.bin",
+  "version": 4,
+  "notes": "Small clock shows the time on days with no game; faster update checks",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-4.bin",
   "signs": {}
 }
