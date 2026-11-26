@@ -1,6 +1,6 @@
 {
-  "version": 4,
-  "notes": "Small clock shows the time on days with no game; faster update checks",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-4.bin",
+  "version": 5,
+  "notes": "Score spacing option; new My Team Sign home-screen icon",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-5.bin",
   "signs": {}
 }
