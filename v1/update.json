@@ -1,6 +1,6 @@
 {
-  "version": 5,
-  "notes": "Score spacing option; new My Team Sign home-screen icon",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-5.bin",
+  "version": 6,
+  "notes": "Logo in the app header; home-screen shortcut named MyTeamSign",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-6.bin",
   "signs": {}
 }
