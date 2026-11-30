@@ -1,6 +1,6 @@
 {
-  "version": 9,
-  "notes": "Updates retry a dropped download; Android address tip; scrolling enters from the right",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-9.bin",
+  "version": 10,
+  "notes": "Test release (same as version 9)",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-10.bin",
   "signs": {}
 }
