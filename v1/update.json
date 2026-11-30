@@ -1,6 +1,6 @@
 {
-  "version": 8,
-  "notes": "Android tip: shows the sign's address to save on Android phones",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-8.bin",
+  "version": 9,
+  "notes": "Updates retry a dropped download; Android address tip; scrolling enters from the right",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-9.bin",
   "signs": {}
 }
