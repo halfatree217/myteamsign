@@ -1,6 +1,6 @@
 {
-  "version": 7,
-  "notes": "Shared scrolling text now enters from the right edge",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-7.bin",
+  "version": 8,
+  "notes": "Android tip: shows the sign's address to save on Android phones",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-8.bin",
   "signs": {}
 }
