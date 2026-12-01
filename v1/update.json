@@ -1,6 +1,6 @@
 {
-  "version": 13,
-  "notes": "Team picker at setup, numbered names for several signs, puck drop and win/loss sounds, MTL Sign naming, home-screen fixes",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-13.bin",
+  "version": 14,
+  "notes": "Tip points DuckDuckGo and in-app browsers to Chrome or Safari for the home-screen shortcut",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-14.bin",
   "signs": {}
 }
