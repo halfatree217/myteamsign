@@ -1,6 +1,6 @@
 {
-  "version": 14,
-  "notes": "Tip points DuckDuckGo and in-app browsers to Chrome or Safari for the home-screen shortcut",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-14.bin",
+  "version": 15,
+  "notes": "Genuine-sign check (approved list), Wi-Fi upload setting",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-15.bin",
   "signs": {}
 }
