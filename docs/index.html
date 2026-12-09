@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>My Team Sign — Live scores, right on your wall</title>
-<meta name="description" content="A handmade wall sign that shows your team's live score with real scoreboard digits. Les scores en direct, sur votre mur.">
+<title>My Team Sign — Live hockey scores, right on your wall</title>
+<meta name="description" content="A handmade wall sign that shows your team's live score with real scoreboard digits. Les scores de hockey en direct, sur votre mur.">
 <link rel="icon" href="img/myteamsign_icon.svg" type="image/svg+xml">
 <link rel="icon" href="img/icon_192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="img/icon_180.png">
 <meta property="og:title" content="My Team Sign">
-<meta property="og:description" content="Live scores, right on your wall. Les scores en direct, sur votre mur.">
+<meta property="og:description" content="Live hockey scores, right on your wall. Les scores de hockey en direct, sur votre mur.">
 <meta property="og:image" content="https://myteamsign.com/img/myteamsign_logo_dark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -157,7 +157,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px 30px;justify-content:space-bet
   <div class="wrap">
     <div>
       <span class="eyebrow"><span class="fr">Fait à la main au Québec</span><span class="en">Handmade in Québec</span></span>
-      <h1><span class="fr">Les scores en direct, sur votre mur.</span><span class="en">Live scores, right on your wall.</span></h1>
+      <h1><span class="fr">Les scores de hockey en direct, sur votre mur.</span><span class="en">Live hockey scores, right on your wall.</span></h1>
       <p class="lede">
         <span class="fr">Un panneau en bois découpé au laser, avec de vrais chiffres de tableau indicateur. Il suit votre équipe tout seul : pointage, période, temps qui reste, et un son à chaque but.</span>
         <span class="en">A laser-cut wooden sign with real scoreboard digits. It follows your team on its own: score, period, time left, and a sound for every goal.</span>
@@ -413,7 +413,7 @@ function setLang(l) {
   document.querySelectorAll("[data-price]").forEach(el => el.firstChild.textContent = l === "fr" ? PRICE + " $ " : "$" + PRICE + " ");   // 189 $ / $189
   document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === l));
   document.querySelectorAll("[data-ph-fr]").forEach(el => el.placeholder = el.dataset["ph" + (l === "fr" ? "Fr" : "En")]);
-  document.title = l === "fr" ? "My Team Sign — Les scores en direct, sur votre mur" : "My Team Sign — Live scores, right on your wall";
+  document.title = l === "fr" ? "My Team Sign — Les scores de hockey en direct, sur votre mur" : "My Team Sign — Live hockey scores, right on your wall";
   try { localStorage.setItem("mts-lang", l); } catch (e) {}
   showLetters();
 }
