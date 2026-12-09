@@ -1,6 +1,6 @@
 {
-  "version": 17,
-  "notes": "7 hockey leagues (NHL, QMJHL, AHL, PWHL, OHL, WHL, ECHL), 2.4 GHz note on Wi-Fi setup",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-17.bin",
+  "version": 18,
+  "notes": "NHL-only options hidden for other leagues",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-18.bin",
   "signs": {}
 }
