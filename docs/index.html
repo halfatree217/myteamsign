@@ -84,6 +84,9 @@ nav a:hover{color:var(--ink)}
 .screen .big{font:400 2.4rem/1 "Share Tech Mono",monospace;color:var(--led);text-shadow:0 0 12px rgba(255,59,48,.7);letter-spacing:.08em}
 .screen .small{font:400 1.1rem/1 "Share Tech Mono",monospace;color:var(--led);opacity:.9;letter-spacing:.2em;margin-top:8px}
 .screen .cap{font-size:.78rem;color:var(--muted);margin-top:10px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 18px}
+.chips>span{border:1px solid var(--line);background:var(--navy2);border-radius:999px;padding:9px 18px;font:700 1rem Inter,sans-serif;letter-spacing:.02em}
+.chips>span b{color:var(--red);font-weight:700}
 
 /* paper sections */
 .paper{background:var(--paper);color:var(--paper-ink)}
@@ -224,7 +227,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px 30px;justify-content:space-bet
     <div class="steps">
       <div class="step"><span class="n">01</span>
         <h3><span class="fr">Choisissez votre équipe</span><span class="en">Pick your team</span></h3>
-        <p><span class="fr">N'importe quelle équipe de la LNH. Vous pourrez changer d'idée plus tard depuis votre téléphone.</span><span class="en">Any NHL team. You can change your mind later from your phone.</span></p></div>
+        <p><span class="fr">N'importe quelle équipe de 7 ligues de hockey, de la LNH à la LHJMQ. Vous pourrez changer d'idée plus tard depuis votre téléphone.</span><span class="en">Any team in 7 hockey leagues, from the NHL to the QMJHL. You can change your mind later from your phone.</span></p></div>
       <div class="step"><span class="n">02</span>
         <h3><span class="fr">Connectez le Wi-Fi</span><span class="en">Connect the Wi-Fi</span></h3>
         <p><span class="fr">Branchez le panneau, ouvrez le Wi-Fi « MyTeamSign » sur votre téléphone et choisissez votre réseau. Deux minutes.</span><span class="en">Plug in the sign, join the "MyTeamSign" Wi-Fi on your phone and pick your network. Two minutes.</span></p></div>
@@ -232,6 +235,25 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px 30px;justify-content:space-bet
         <h3><span class="fr">Profitez du match</span><span class="en">Enjoy the game</span></h3>
         <p><span class="fr">Le panneau suit chaque match en direct, tout seul, et se met à jour automatiquement la nuit.</span><span class="en">The sign follows every game live, on its own, and updates itself overnight.</span></p></div>
     </div>
+  </div>
+</section>
+
+<!-- LEAGUES -->
+<section id="ligues" style="padding-top:0">
+  <div class="wrap">
+    <span class="eyebrow"><span class="fr">Ligues</span><span class="en">Leagues</span></span>
+    <h2><span class="fr">7 ligues de hockey. 167 équipes.</span><span class="en">7 hockey leagues. 167 teams.</span></h2>
+    <div class="chips">
+      <span><span class="fr">LNH</span><span class="en">NHL</span></span>
+      <span><span class="fr">LHJMQ</span><span class="en">QMJHL</span></span>
+      <span><span class="fr">LAH</span><span class="en">AHL</span></span>
+      <span><span class="fr">LPHF</span><span class="en">PWHL</span></span>
+      <span>OHL</span><span>WHL</span><span>ECHL</span>
+    </div>
+    <p class="lede">
+      <span class="fr">Pointage en direct, période, temps et buts pour toutes les ligues. Les tirs au but, les avantages numériques et le nom des marqueurs : LNH seulement.</span>
+      <span class="en">Live score, period, clock and goals in every league. Shots on goal, power plays and scorer names: NHL only.</span>
+    </p>
   </div>
 </section>
 
@@ -376,9 +398,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px 30px;justify-content:space-bet
       <details><summary><span class="fr">Y a-t-il des frais mensuels ?</span><span class="en">Are there monthly fees?</span></summary>
         <p><span class="fr">Non. Vous payez le panneau une fois, et les scores et mises à jour sont gratuits.</span><span class="en">No. You pay for the sign once, and scores and updates are free.</span></p></details>
       <details><summary><span class="fr">Je peux changer d'équipe ?</span><span class="en">Can I change teams?</span></summary>
-        <p><span class="fr">Oui, en tout temps, depuis votre téléphone. La carte en bois reste celle que vous avez choisie à la commande.</span><span class="en">Yes, any time, from your phone. The wooden map stays the one you chose when ordering.</span></p></details>
+        <p><span class="fr">Oui, en tout temps, depuis votre téléphone, même pour une équipe d'une autre ligue. La carte en bois reste celle que vous avez choisie à la commande.</span><span class="en">Yes, any time, from your phone, even a team in another league. The wooden map stays the one you chose when ordering.</span></p></details>
       <details><summary><span class="fr">Et les autres sports ?</span><span class="en">What about other sports?</span></summary>
-        <p><span class="fr">Pour l'instant, le hockey. D'autres sports pourront s'ajouter plus tard par une mise à jour.</span><span class="en">Hockey for now. Other sports may be added later through an update.</span></p></details>
+        <p><span class="fr">Pour l'instant, le hockey, dans 7 ligues. D'autres sports pourront s'ajouter plus tard par une mise à jour.</span><span class="en">Hockey for now, in 7 leagues. Other sports may be added later through an update.</span></p></details>
       <details><summary><span class="fr">Quel est le délai ?</span><span class="en">How long does it take?</span></summary>
         <p><span class="fr">Chaque panneau est fait sur commande. On vous confirme le délai et la livraison quand on vous répond.</span><span class="en">Every sign is made to order. We'll confirm the timing and delivery when we reply.</span></p></details>
     </div>
@@ -389,7 +411,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px 30px;justify-content:space-bet
 <footer>
   <div class="wrap">
     <div><img class="foot-logo" src="img/myteamsign_logo_dark.svg" alt="My Team Sign">© 2026 My Team Sign · Drummondville, QC · <a href="mailto:hello@myteamsign.com">hello@myteamsign.com</a></div>
-    <div><span class="fr">My Team Sign n'est pas affilié à la LNH ni à ses équipes.</span><span class="en">My Team Sign is not affiliated with the NHL or its teams.</span></div>
+    <div><span class="fr">My Team Sign n'est affilié à aucune des ligues nommées ici (LNH, LHJMQ, LAH, LPHF, OHL, WHL, ECHL) ni à leurs équipes.</span><span class="en">My Team Sign is not affiliated with any league named here (NHL, QMJHL, AHL, PWHL, OHL, WHL, ECHL) or their teams.</span></div>
   </div>
 </footer>
 
@@ -399,9 +421,10 @@ const ORDER_EMAIL = "hello@myteamsign.com";
 const PRICE = 189;
 // ----------------------------------
 
-const TEAMS = [["ANA","Anaheim"],["BOS","Boston"],["BUF","Buffalo"],["CGY","Calgary"],["CAR","Carolina"],["CHI","Chicago"],["COL","Colorado"],["CBJ","Columbus"],["DAL","Dallas"],["DET","Detroit"],["EDM","Edmonton"],["FLA","Florida"],["LAK","Los Angeles"],["MIN","Minnesota"],["MTL","Montréal"],["NSH","Nashville"],["NJD","New Jersey"],["NYI","New York (NYI)"],["NYR","New York (NYR)"],["OTT","Ottawa"],["PHI","Philadelphia"],["PIT","Pittsburgh"],["SJS","San Jose"],["SEA","Seattle"],["STL","St. Louis"],["TBL","Tampa Bay"],["TOR","Toronto"],["UTA","Utah"],["VAN","Vancouver"],["VGK","Vegas"],["WSH","Washington"],["WPG","Winnipeg"]];
+const LEAGUES = [["NHL", [["ANA", "Anaheim"], ["BOS", "Boston"], ["BUF", "Buffalo"], ["CGY", "Calgary"], ["CAR", "Carolina"], ["CHI", "Chicago"], ["COL", "Colorado"], ["CBJ", "Columbus"], ["DAL", "Dallas"], ["DET", "Detroit"], ["EDM", "Edmonton"], ["FLA", "Florida"], ["LAK", "Los Angeles"], ["MIN", "Minnesota"], ["MTL", "Montréal"], ["NSH", "Nashville"], ["NJD", "New Jersey"], ["NYI", "New York (NYI)"], ["NYR", "New York (NYR)"], ["OTT", "Ottawa"], ["PHI", "Philadelphia"], ["PIT", "Pittsburgh"], ["SJS", "San Jose"], ["SEA", "Seattle"], ["STL", "St. Louis"], ["TBL", "Tampa Bay"], ["TOR", "Toronto"], ["UTA", "Utah"], ["VAN", "Vancouver"], ["VGK", "Vegas"], ["WSH", "Washington"], ["WPG", "Winnipeg"]]], ["QMJHL / LHJMQ", [["BAC", "Baie-Comeau"], ["BLB", "Blainville-Boisbriand"], ["CAP", "Cape Breton"], ["CHA", "Charlottetown"], ["CHI", "Chicoutimi"], ["DRU", "Drummondville"], ["GAT", "Gatineau"], ["HAL", "Halifax"], ["MON", "Moncton"], ["NFL", "Newfoundland"], ["QUE", "Québec"], ["RIM", "Rimouski"], ["ROU", "Rouyn-Noranda"], ["SNB", "Saint John"], ["SHA", "Shawinigan"], ["SHE", "Sherbrooke"], ["VDO", "Val-d'Or"], ["VIC", "Victoriaville"]]], ["AHL", [["ABB", "Abbotsford"], ["BAK", "Bakersfield"], ["BEL", "Belleville"], ["CGY", "Calgary"], ["CLT", "Charlotte"], ["CHI", "Chicago"], ["CLE", "Cleveland"], ["CV", "Coachella Valley"], ["COL", "Colorado"], ["GR", "Grand Rapids"], ["HAM", "Hamilton"], ["HFD", "Hartford"], ["HSK", "Henderson"], ["HER", "Hershey"], ["IA", "Iowa"], ["LAV", "Laval"], ["LV", "Lehigh Valley"], ["MB", "Manitoba"], ["MIL", "Milwaukee"], ["ONT", "Ontario"], ["PRO", "Providence"], ["ROC", "Rochester"], ["RFD", "Rockford"], ["SD", "San Diego"], ["SJ", "San Jose"], ["SPR", "Springfield"], ["SYR", "Syracuse"], ["TEX", "Texas"], ["TOR", "Toronto"], ["TUC", "Tucson"], ["UTC", "Utica"], ["WBS", "Wilkes-Barre/Scranton"]]], ["PWHL", [["BOS", "Boston"], ["DET", "Detroit"], ["HAM", "Hamilton"], ["MIN", "Minnesota"], ["MTL", "Montréal"], ["NY", "New York"], ["OTT", "Ottawa"], ["SJ", "San Jose"], ["SEA", "Seattle"], ["TOR", "Toronto"], ["VAN", "Vancouver"], ["VGS", "Vegas"]]], ["OHL", [["BAR", "Barrie"], ["BRAM", "Brampton"], ["BFD", "Brantford"], ["ER", "Erie"], ["FLNT", "Flint"], ["GUE", "Guelph"], ["KGN", "Kingston"], ["KIT", "Kitchener"], ["LDN", "London"], ["NIAG", "Niagara"], ["NB", "North Bay"], ["OSH", "Oshawa"], ["OTT", "Ottawa"], ["OS", "Owen Sound"], ["PBO", "Peterborough"], ["SAG", "Saginaw"], ["SAR", "Sarnia"], ["SOO", "Sault Ste. Marie"], ["SBY", "Sudbury"], ["WSR", "Windsor"]]], ["WHL", [["BDN", "Brandon"], ["CGY", "Calgary"], ["EDM", "Edmonton"], ["EVT", "Everett"], ["KAM", "Kamloops"], ["KEL", "Kelowna"], ["LET", "Lethbridge"], ["MH", "Medicine Hat"], ["MJ", "Moose Jaw"], ["PEN", "Penticton"], ["POR", "Portland"], ["PA", "Prince Albert"], ["PG", "Prince George"], ["RD", "Red Deer"], ["REG", "Regina"], ["SAS", "Saskatoon"], ["SEA", "Seattle"], ["SPO", "Spokane"], ["SC", "Swift Current"], ["TC", "Tri-City"], ["VAN", "Vancouver"], ["VIC", "Victoria"], ["WEN", "Wenatchee"]]], ["ECHL", [["ADK", "Adirondack"], ["ALN", "Allen"], ["ATL", "Atlanta"], ["BLM", "Bloomington"], ["CIN", "Cincinnati"], ["FLA", "Florida"], ["FW", "Fort Wayne"], ["GSO", "Greensboro"], ["GVL", "Greenville"], ["IDH", "Idaho"], ["IND", "Indy"], ["JAX", "Jacksonville"], ["KAL", "Kalamazoo"], ["KC", "Kansas City"], ["MNE", "Maine"], ["NM", "New Mexico"], ["NOR", "Norfolk"], ["ORL", "Orlando"], ["RC", "Rapid City"], ["REA", "Reading"], ["SAV", "Savannah"], ["SC", "South Carolina"], ["TAH", "Tahoe"], ["TOL", "Toledo"], ["TRE", "Trenton"], ["TR", "Trois-Rivières"], ["TUL", "Tulsa"], ["WHL", "Wheeling"], ["WIC", "Wichita"], ["WOR", "Worcester"]]]];
 const sel = document.getElementById("team");
-sel.innerHTML = TEAMS.map(([c, n]) => `<option value="${c}"${c === "MTL" ? " selected" : ""}>${n} — ${c}</option>`).join("");
+sel.innerHTML = LEAGUES.map(([lg, teams]) => `<optgroup label="${lg}">` + teams.map(([c, n]) =>
+  `<option value="${lg} ${c}"${lg === "NHL" && c === "MTL" ? " selected" : ""}>${n} — ${c} (${lg})</option>`).join("") + "</optgroup>").join("");
 
 
 // language
@@ -435,7 +458,7 @@ document.getElementById("order").addEventListener("submit", e => {
     (fr ? "Gravure : " : "Engraving: ") + (f.engrave.value || "—"),
     "", f.msg.value
   ];
-  const subject = (fr ? "Commande My Team Sign — " : "My Team Sign order — ") + sel.value;
+  const subject = (fr ? "Commande My Team Sign — " : "My Team Sign order — ") + sel.value;   // e.g. "QMJHL / LHJMQ DRU"
   location.href = "mailto:" + ORDER_EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
   document.getElementById("sent").style.display = "block";
 });
