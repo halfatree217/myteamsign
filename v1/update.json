@@ -1,6 +1,6 @@
 {
-  "version": 15,
-  "notes": "Genuine-sign check (approved list), Wi-Fi upload setting",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-15.bin",
+  "version": 16,
+  "notes": "Next game shows its real start time",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-16.bin",
   "signs": {}
 }
