@@ -1,6 +1,6 @@
 {
-  "version": 16,
-  "notes": "Next game shows its real start time",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-16.bin",
+  "version": 17,
+  "notes": "7 hockey leagues (NHL, QMJHL, AHL, PWHL, OHL, WHL, ECHL), 2.4 GHz note on Wi-Fi setup",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-17.bin",
   "signs": {}
 }
