@@ -1,0 +1,4 @@
+MYTEAMSIGN APPROVED SIGNS
+# One Sign ID per line (12 characters, from the sign's Serial Monitor or phone page),
+# then a note if you like. Edit with tools/approve_sign.py. Don't change the first line.
+08CA9D470968  Martin Lampron, v1 prototype
