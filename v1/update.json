@@ -1,6 +1,6 @@
 {
-  "version": 18,
-  "notes": "NHL-only options hidden for other leagues",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-18.bin",
+  "version": 19,
+  "notes": "Dashes instead of 0:00 during other leagues' intermissions",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-19.bin",
   "signs": {}
 }
