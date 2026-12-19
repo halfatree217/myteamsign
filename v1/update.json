@@ -1,6 +1,6 @@
 {
-  "version": 20,
-  "notes": "Next game scrolls as TODAY - MIN / WED - MIN across the side-by-side letter displays",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-20.bin",
+  "version": 21,
+  "notes": "Upcoming game shows the opponent's city (TODAY - MINNESOTA)",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-21.bin",
   "signs": {}
 }
