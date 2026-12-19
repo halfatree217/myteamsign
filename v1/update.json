@@ -1,6 +1,6 @@
 {
-  "version": 22,
-  "notes": "New Display option: long text slides in from the right or starts on screen",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-22.bin",
+  "version": 23,
+  "notes": "During games, short text on the right letter display sits at the right edge",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-23.bin",
   "signs": {}
 }
