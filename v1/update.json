@@ -1,6 +1,6 @@
 {
-  "version": 19,
-  "notes": "Dashes instead of 0:00 during other leagues' intermissions",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-19.bin",
+  "version": 20,
+  "notes": "Next game scrolls as TODAY - MIN / WED - MIN across the side-by-side letter displays",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-20.bin",
   "signs": {}
 }
