@@ -1,6 +1,6 @@
 {
-  "version": 21,
-  "notes": "Upcoming game shows the opponent's city (TODAY - MINNESOTA)",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-21.bin",
+  "version": 22,
+  "notes": "New Display option: long text slides in from the right or starts on screen",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-22.bin",
   "signs": {}
 }
