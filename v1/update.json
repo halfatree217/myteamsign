@@ -1,6 +1,6 @@
 {
-  "version": 23,
-  "notes": "During games, short text on the right letter display sits at the right edge",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-23.bin",
+  "version": 24,
+  "notes": "Warm-up: one line across both letters (PRE-GAME - MINNESOTA, PUCK DROP IN 12 MIN)",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-24.bin",
   "signs": {}
 }
