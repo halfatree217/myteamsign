@@ -1,6 +1,6 @@
 {
-  "version": 31,
-  "notes": "Data-use note when score checks are set faster than 10 s",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-31.bin",
+  "version": 32,
+  "notes": "Shots on goal shown as 4 SOG 13 (fits without scrolling)",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-32.bin",
   "signs": {}
 }
