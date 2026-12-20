@@ -1,6 +1,6 @@
 {
-  "version": 35,
-  "notes": "Shots on goal also shown during intermissions",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-35.bin",
+  "version": 36,
+  "notes": "Live scores of the other games in your division (TOR 3-2 BOS P2)",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-36.bin",
   "signs": {}
 }
