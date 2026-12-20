@@ -1,6 +1,6 @@
 {
-  "version": 39,
-  "notes": "Clock display changes brightness right away",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-39.bin",
+  "version": 40,
+  "notes": "Halo LED strip (GPIO32): team colour glow, goal light, brightness and night dimming",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-40.bin",
   "signs": {}
 }
