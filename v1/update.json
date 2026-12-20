@@ -1,6 +1,6 @@
 {
-  "version": 36,
-  "notes": "Live scores of the other games in your division (TOR 3-2 BOS P2)",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-36.bin",
+  "version": 37,
+  "notes": "Intermission clock counts down on the sign; division scores during intermissions only",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-37.bin",
   "signs": {}
 }
