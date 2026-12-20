@@ -1,6 +1,6 @@
 {
-  "version": 41,
-  "notes": "Outside temperature between games (TEMP -12°), city or automatic location on the phone page",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-41.bin",
+  "version": 42,
+  "notes": "Halo: LED-tuned team colours (full-strength blues and greens, silver as white)",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-42.bin",
   "signs": {}
 }
