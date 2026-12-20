@@ -1,6 +1,6 @@
 {
-  "version": 34,
-  "notes": "Intermission in full; shots on goal SOG 8-12 (SOG18-12 when both double digits)",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-34.bin",
+  "version": 35,
+  "notes": "Shots on goal also shown during intermissions",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-35.bin",
   "signs": {}
 }
