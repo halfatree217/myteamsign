@@ -1,6 +1,6 @@
 {
-  "version": 40,
-  "notes": "Halo LED strip (GPIO32): team colour glow, goal light, brightness and night dimming",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-40.bin",
+  "version": 41,
+  "notes": "Outside temperature between games (TEMP -12°), city or automatic location on the phone page",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-41.bin",
   "signs": {}
 }
