@@ -1,6 +1,6 @@
 {
-  "version": 38,
-  "notes": "Score display brightness boost (Display & night), +2 by default",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-38.bin",
+  "version": 39,
+  "notes": "Clock display changes brightness right away",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-39.bin",
   "signs": {}
 }
