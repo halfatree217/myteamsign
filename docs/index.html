@@ -145,7 +145,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px 30px;justify-content:space-bet
     <a class="brand" href="#top"><img src="img/myteamsign_logo_wide_dark.svg" alt="My Team Sign"></a>
     <nav>
       <a href="#comment"><span class="fr">Comment ça marche</span><span class="en">How it works</span></a>
-      <a href="#prix"><span class="fr">Inclus</span><span class="en">Included</span></a>
+      <a href="#prix"><span class="fr">Prix</span><span class="en">Price</span></a>
       <a href="#faq">FAQ</a>
       <a href="#commander"><span class="fr">Commander</span><span class="en">Order</span></a>
     </nav>
@@ -169,7 +169,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px 30px;justify-content:space-bet
       </p>
       <div class="cta-row">
         <a class="btn btn-red" href="#commander"><span class="fr">Commander le mien</span><span class="en">Order mine</span></a>
-       
+        <span class="price-chip"><b data-price>229 $</b></span>
       </div>
     </div>
     <div class="hero-art" aria-hidden="true">
@@ -360,9 +360,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px 30px;justify-content:space-bet
 <!-- PRICE -->
 <section id="prix">
   <div class="wrap center">
-    <span class="eyebrow"><span class="fr">Ce qui est inclus</span><span class="en">What's included</span></span>
-    <h2><span class="fr">Tout est dans la boîte. Aucun abonnement.</span><span class="en">Everything in the box. No subscription.</span></h2>
+    <span class="eyebrow"><span class="fr">Prix</span><span class="en">Price</span></span>
+    <h2><span class="fr">Un prix. Aucun abonnement.</span><span class="en">One price. No subscription.</span></h2>
     <div class="price-card">
+      <div class="amount" data-price>229 $ <small>CAD</small></div>
+      <div style="color:var(--muted)"><span class="fr">taxes en sus</span><span class="en">plus tax</span></div>
       <ul>
         <li><span class="fr">Le panneau, avec la carte de la ville de votre équipe</span><span class="en">The sign, with your team's city map</span></li>
         <li><span class="fr">Bloc d'alimentation USB et câble</span><span class="en">USB power adapter and cable</span></li>
@@ -437,6 +439,7 @@ sel.innerHTML = LEAGUES.map(([lg, teams]) => `<optgroup label="${lg}${lg === "NH
 
 // language
 let lang = "en";
+const PRICE = 229;
 function setLang(l) {
   lang = l;
   document.body.className = "l-" + l;
@@ -445,6 +448,7 @@ function setLang(l) {
   document.querySelectorAll("[data-ph-fr]").forEach(el => el.placeholder = el.dataset["ph" + (l === "fr" ? "Fr" : "En")]);
   document.title = l === "fr" ? "My Team Sign — Les scores de hockey en direct, sur votre mur" : "My Team Sign — Live hockey scores, right on your wall";
   try { localStorage.setItem("mts-lang", l); } catch (e) {}
+  document.querySelectorAll("[data-price]").forEach(el => el.firstChild.textContent = l === "fr" ? PRICE + " $ " : "$" + PRICE + " ");   // 229 $ / $229
   showLetters();
 }
 document.querySelectorAll(".lang button").forEach(b => b.onclick = () => setLang(b.dataset.lang));
