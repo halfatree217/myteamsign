@@ -1,6 +1,6 @@
 {
-  "version": 32,
-  "notes": "Shots on goal shown as 4 SOG 13 (fits without scrolling)",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-32.bin",
+  "version": 33,
+  "notes": "Intermissions: 1ST INTERMISSION across both letters",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-33.bin",
   "signs": {}
 }
