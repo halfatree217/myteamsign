@@ -1,6 +1,6 @@
 {
-  "version": 37,
-  "notes": "Intermission clock counts down on the sign; division scores during intermissions only",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-37.bin",
+  "version": 38,
+  "notes": "Score display brightness boost (Display & night), +2 by default",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-38.bin",
   "signs": {}
 }
