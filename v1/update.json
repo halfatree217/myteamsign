@@ -1,6 +1,6 @@
 {
-  "version": 28,
-  "notes": "New defaults: left period, right opponent + power play, shots on goal across both",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-28.bin",
+  "version": 29,
+  "notes": "Power play on both sides: shared view (PP on the left, time left on the right)",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-29.bin",
   "signs": {}
 }
