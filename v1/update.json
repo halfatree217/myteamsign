@@ -1,6 +1,6 @@
 {
-  "version": 30,
-  "notes": "Power play shared across both letters by default",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-30.bin",
+  "version": 31,
+  "notes": "Data-use note when score checks are set faster than 10 s",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-31.bin",
   "signs": {}
 }
