@@ -103,6 +103,20 @@ nav a:hover{color:var(--ink)}
 @media (max-width:860px){.craft{grid-template-columns:1fr}}
 .layers svg{width:100%;height:auto;display:block}
 
+/* two models */
+.tiers{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:6px}
+.tier-name{color:var(--muted);font-weight:600;font-size:.95rem}
+.choice{grid-column:1/-1;border:0;padding:0;margin:0}
+.choice legend{font-size:.9rem;font-weight:600;margin-bottom:8px}
+.choice .opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.choice label.opt{display:block;position:relative;border:2px solid rgba(0,0,0,.15);border-radius:14px;padding:14px 16px;cursor:pointer;background:#fff}
+.choice input{position:absolute;opacity:0;pointer-events:none}
+.choice label.opt:has(input:checked){border-color:var(--red);box-shadow:0 0 0 3px rgba(230,57,70,.15)}
+.choice label.opt:has(input:focus-visible){outline:2px solid var(--red);outline-offset:2px}
+.choice b{display:block;font-size:1.05rem}
+.choice small{display:block;color:#5b6070;margin-top:4px;line-height:1.4}
+.choice .p{display:block;margin-top:6px;font-weight:700}
+@media(max-width:560px){.choice .opts,.tiers{grid-template-columns:1fr}}
 /* price */
 .price-card{max-width:560px;margin:36px auto 0;background:var(--navy2);border:1px solid var(--line);border-radius:20px;padding:34px;text-align:center}
 .price-card .amount{font:400 3.2rem/1 "Alfa Slab One",Georgia,serif;margin:6px 0 4px}
@@ -169,7 +183,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px 30px;justify-content:space-bet
       </p>
       <div class="cta-row">
         <a class="btn btn-red" href="#commander"><span class="fr">Commander le mien</span><span class="en">Order mine</span></a>
-        <span class="price-chip"><b data-price>229 $</b></span>
+        <span class="price-chip"><span class="fr">À partir de</span><span class="en">From</span> <b data-price>199 $</b></span>
       </div>
     </div>
     <div class="hero-art" aria-hidden="true">
@@ -361,14 +375,17 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px 30px;justify-content:space-bet
 <section id="prix">
   <div class="wrap center">
     <span class="eyebrow"><span class="fr">Prix</span><span class="en">Price</span></span>
-    <h2><span class="fr">Un prix. Aucun abonnement.</span><span class="en">One price. No subscription.</span></h2>
+    <h2><span class="fr">Deux choix. Aucun abonnement.</span><span class="en">Two choices. No subscription.</span></h2>
     <div class="price-card">
-      <div class="amount" data-price>229 $ <small>CAD</small></div>
+      <div class="tiers">
+        <div><div class="tier-name"><span class="fr">Sans lumières</span><span class="en">Without lights</span></div><div class="amount" data-price>199 $ <small>CAD</small></div></div>
+        <div><div class="tier-name"><span class="fr">Avec halo lumineux</span><span class="en">With halo lights</span></div><div class="amount" data-price data-p="229">229 $ <small>CAD</small></div></div>
+      </div>
       <div style="color:var(--muted)"><span class="fr">taxes en sus</span><span class="en">plus tax</span></div>
       <ul>
         <li><span class="fr">Le panneau, avec la carte de la ville de votre équipe</span><span class="en">The sign, with your team's city map</span></li>
         <li><span class="fr">Bloc d'alimentation USB et câble</span><span class="en">USB power adapter and cable</span></li>
-        <li><span class="fr">Halo lumineux derrière la carte, aux couleurs de votre équipe</span><span class="en">Halo lights behind the map, in your team's colour</span></li>
+        <li><span class="fr">Avec le halo : une lueur derrière la carte aux couleurs de votre équipe</span><span class="en">With the halo: a glow behind the map in your team's colour</span></li>
         <li><span class="fr">Prêt à accrocher au mur</span><span class="en">Ready to hang on the wall</span></li>
         <li><span class="fr">Scores en direct et mises à jour à vie, sans frais</span><span class="en">Live scores and lifetime updates, free</span></li>
       </ul>
@@ -390,6 +407,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px 30px;justify-content:space-bet
       <label><span><span class="fr">Votre courriel</span><span class="en">Your email</span></span><input name="email" type="email" required autocomplete="email"></label>
       <label><span><span class="fr">Votre équipe</span><span class="en">Your team</span></span><select name="team" id="team" required></select></label>
       <label><span><span class="fr">Quantité</span><span class="en">Quantity</span></span><input name="qty" type="number" min="1" value="1"></label>
+      <fieldset class="choice">
+        <legend><span class="fr">Votre panneau</span><span class="en">Your sign</span></legend>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="model" value="halo" checked><b><span class="fr">Avec halo lumineux</span><span class="en">With halo lights</span></b><small><span class="fr">Une lueur derrière la carte aux couleurs de votre équipe, qui s'anime à chaque but.</span><span class="en">A glow behind the map in your team's colour, with a light show for every goal.</span></small><span class="p" data-price data-p="229">229 $</span></label>
+          <label class="opt"><input type="radio" name="model" value="plain"><b><span class="fr">Sans lumières</span><span class="en">Without lights</span></b><small><span class="fr">Le même panneau, sans le halo.</span><span class="en">The same sign, without the halo.</span></small><span class="p" data-price>199 $</span></label>
+        </div>
+      </fieldset>
       <label class="full"><span><span class="fr">Gravure personnelle (facultatif)</span><span class="en">Personal engraving (optional)</span></span><input name="engrave" data-ph-fr="Ex. : Famille Tremblay" data-ph-en="E.g. The Tremblay Family"></label>
       <label class="full"><span><span class="fr">Message (facultatif)</span><span class="en">Message (optional)</span></span><textarea name="msg" data-ph-fr="Une date de livraison, un cadeau, une question…" data-ph-en="A delivery date, a gift, a question…"></textarea></label>
       <p class="form-note"><span class="fr">Rien à payer maintenant : on vous écrit d'abord pour tout confirmer.</span><span class="en">Nothing to pay now: we'll write to you first to confirm everything.</span></p>
@@ -439,7 +463,7 @@ sel.innerHTML = LEAGUES.map(([lg, teams]) => `<optgroup label="${lg}${lg === "NH
 
 // language
 let lang = "en";
-const PRICE = 229;
+const PRICE = 199;   // without lights; elements with data-p show their own price (229 with the halo)
 function setLang(l) {
   lang = l;
   document.body.className = "l-" + l;
@@ -448,7 +472,7 @@ function setLang(l) {
   document.querySelectorAll("[data-ph-fr]").forEach(el => el.placeholder = el.dataset["ph" + (l === "fr" ? "Fr" : "En")]);
   document.title = l === "fr" ? "My Team Sign — Les scores de hockey en direct, sur votre mur" : "My Team Sign — Live hockey scores, right on your wall";
   try { localStorage.setItem("mts-lang", l); } catch (e) {}
-  document.querySelectorAll("[data-price]").forEach(el => el.firstChild.textContent = l === "fr" ? PRICE + " $ " : "$" + PRICE + " ");   // 229 $ / $229
+  document.querySelectorAll("[data-price]").forEach(el => { const v = el.dataset.p || PRICE; el.firstChild.textContent = l === "fr" ? v + " $ " : "$" + v + " "; });   // 199 $ / $199
   showLetters();
 }
 document.querySelectorAll(".lang button").forEach(b => b.onclick = () => setLang(b.dataset.lang));
@@ -465,6 +489,7 @@ document.getElementById("order").addEventListener("submit", e => {
     (fr ? "Nom : " : "Name: ") + f.name.value,
     (fr ? "Courriel : " : "Email: ") + f.email.value,
     (fr ? "Équipe : " : "Team: ") + sel.options[sel.selectedIndex].text,
+    (fr ? "Panneau : " : "Sign: ") + (f.model.value === "halo" ? (fr ? "avec halo lumineux (229 $)" : "with halo lights ($229)") : (fr ? "sans lumières (199 $)" : "without lights ($199)")),
     (fr ? "Quantité : " : "Quantity: ") + f.qty.value,
     (fr ? "Gravure : " : "Engraving: ") + (f.engrave.value || "—"),
     "", f.msg.value
