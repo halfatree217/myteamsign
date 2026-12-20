@@ -1,6 +1,6 @@
 {
-  "version": 26,
-  "notes": "Smoother scrolling: letters keep moving during score checks and sounds",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-26.bin",
+  "version": 27,
+  "notes": "Shots on goal shown across both letter displays (one setting)",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-27.bin",
   "signs": {}
 }
