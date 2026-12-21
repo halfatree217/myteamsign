@@ -1,6 +1,6 @@
 {
-  "version": 43,
-  "notes": "Reminders between games: weekly, every 2 weeks, yearly or once (RECYCLING TOMORROW)",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-43.bin",
+  "version": 44,
+  "notes": "Starting goalie (NHL): MONTEMBEAULT IN NET in warm-up or at puck drop, can be turned off",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-44.bin",
   "signs": {}
 }
