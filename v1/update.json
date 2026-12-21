@@ -1,6 +1,6 @@
 {
-  "version": 46,
-  "notes": "Wi-Fi speaker: goal sounds on a Sonos, Google Nest or Chromecast (Sounds page)",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-46.bin",
+  "version": 47,
+  "notes": "Halo current limit (0.4 A) so the whole sign stays within the ESP32's USB power",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-47.bin",
   "signs": {}
 }
