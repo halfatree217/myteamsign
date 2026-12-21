@@ -1,6 +1,6 @@
 {
-  "version": 44,
-  "notes": "Starting goalie (NHL): MONTEMBEAULT IN NET in warm-up or at puck drop, can be turned off",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-44.bin",
+  "version": 45,
+  "notes": "Starting goalie shows in the pre-game line only",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-45.bin",
   "signs": {}
 }
