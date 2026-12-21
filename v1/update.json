@@ -1,6 +1,6 @@
 {
-  "version": 45,
-  "notes": "Starting goalie shows in the pre-game line only",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-45.bin",
+  "version": 46,
+  "notes": "Wi-Fi speaker: goal sounds on a Sonos, Google Nest or Chromecast (Sounds page)",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-46.bin",
   "signs": {}
 }
