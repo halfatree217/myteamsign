@@ -1,6 +1,6 @@
 {
-  "version": 42,
-  "notes": "Halo: LED-tuned team colours (full-strength blues and greens, silver as white)",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-42.bin",
+  "version": 43,
+  "notes": "Reminders between games: weekly, every 2 weeks, yearly or once (RECYCLING TOMORROW)",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-43.bin",
   "signs": {}
 }
