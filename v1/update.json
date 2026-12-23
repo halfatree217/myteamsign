@@ -1,6 +1,6 @@
 {
-  "version": 47,
-  "notes": "Halo current limit (0.4 A) so the whole sign stays within the ESP32's USB power",
-  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-47.bin",
+  "version": 48,
+  "notes": "Plug in 3 times to open Wi-Fi setup; optional Direct Wi-Fi (sign's own network, page at 192.168.4.1)",
+  "bin": "https://raw.githubusercontent.com/halfatree217/myteamsign/main/v1/bin/MyTeamSign_v1-48.bin",
   "signs": {}
 }
